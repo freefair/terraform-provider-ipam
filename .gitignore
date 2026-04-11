@@ -1,0 +1,9 @@
+terraform-provider-ipam
+dist/
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.idea/
+.vscode/
+*.swp
