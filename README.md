@@ -1,5 +1,8 @@
 # Terraform Provider: IPAM
 
+[![Tests](https://github.com/freefair/terraform-provider-ipam/actions/workflows/test.yml/badge.svg)](https://github.com/freefair/terraform-provider-ipam/actions/workflows/test.yml)
+[![Registry](https://img.shields.io/badge/terraform-registry-blueviolet)](https://registry.terraform.io/providers/freefair/ipam/latest)
+
 IP address management for Terraform. Allocates IP addresses from defined network ranges, fully managed in the Terraform state — no external database, API, or binary required.
 
 Replaces patterns like `data "external"` + `local-exec` provisioners with proper Terraform resources that have a full CRUD lifecycle.
